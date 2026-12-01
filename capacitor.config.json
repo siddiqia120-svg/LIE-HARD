@@ -1,0 +1,9 @@
+{
+  "appId": "com.liehard.office",
+  "appName": "LIE HARD",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
