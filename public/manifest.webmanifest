@@ -1,0 +1,18 @@
+{
+  "name": "LIE HARD — Office Bluff Game",
+  "short_name": "LIE HARD",
+  "description": "Catch Me If You Can — Office Multiplayer Bluffing Game",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0b14",
+  "theme_color": "#0d0b14",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
